@@ -1,1 +1,1 @@
-.
+In many warehouse and small industries, materials such as medium sized boxes are still moved manually from one place to another. This requires significant human effort which leads to worker fatigue and risk of injury. There is a need for semi automatic material transfer system that can safely and efficiently move boxes within workspace. System should reduce manual labor, improve transportation speed, ensure safety while operating within limited space and budget constraints. 
